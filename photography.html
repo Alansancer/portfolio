@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <title>Portfolio SanCer Design</title>
+</head>
+<body>
+    <nav class="navbar sm:navbar-expand bg-1 fg-2">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#casa">Sancer Design</a>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog class="drawer drawer-end " id="navbarNav" aria-labelledby="navbarNavLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body">
+        <ul class="navbar-nav d-flex flex-wrap ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#casa">Home</a>
+          </li>
+          <button class="btn-solid theme-secondary" type="button" data-bs-toggle="menu" aria-expanded="false">Portfolio</button>
+            <div class="menu menu-translucent">
+                <a class="menu-item" href="./photography.html">Photography</a>
+                <a class="menu-item" href="./motion.html" disabled>Motion Graphics</a>
+                <a class="menu-item" href="./video.html" disabled>Video Editing</a>
+                <hr class="menu-divider">
+                <a class="menu-item" href="./illustrations.html" disabled>Illustrations</a>
+                <a class="menu-item" href="./art.html" disabled>Traditional Art</a>
+            </div>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="./about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="./contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </dialog>
+  </div>
+</nav>
+<header>
+    <div class="container">
+    <div class="row">
+        <div class="col-6">
+            <h1>Photography</h1>
+            <p>I have been taking photographs for ages, although in the past couple years I have been trying to perfect my photogrpahy</p>
+        </div>
+    </div>
+    </div>
+</header>
+
+<main>
+    <div class="container">
+    <div id="carouselVariable" class="carousel carousel-auto slide" data-bs-ends="stop" style="--bs-carousel-items-gap: 1rem;">
+  <div class="d-flex justify-content-between align-items-center">
+    <h5 class="mb-0">Photographs</h5>
+    <div>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselVariable" data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem;">
+        <span class="carousel-icon-prev" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselVariable" data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem;">
+        <span class="carousel-icon-next" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active" style="width: 500px;">
+        <picture>
+            <source type="image/jpeg" sizes="(max-width:570px) 100vw, 960px" srcset="content/img/Algonquin-320x.jpg 320w, content/img/Algonquin-960x.jpg 960w, content/img/Algonquin-1440x.jpg 1440w, content/img/Algonquin-1920.jpg 1920w">
+            <img src="content/img/Algonquin-320x.jpg" class="d-block w-100 rounded-5" alt="Algonquin collge building top">
+        </picture>
+    </div>
+    <div class="carousel-item" style="width: 500px;">
+         <picture>
+            <source type="image/jpeg" sizes="(max-width:570px) 100vw, 960px" srcset="content/img/bluehouse-320x.JPEG 320w, content/img/bluehouse-960x.JPEG 960w, content/img/bluehouse-1440x.JPEG 1440w content/img/bluehouse-1920x 1920w">
+            <img src="content/img/bluehouse-320x.JPEG" class="d-block w-100 rounded-5" alt="Ottawa Building with a blue shed">
+        </picture>
+   </div>
+    <div class="carousel-item" style="width: 500px;">
+        <picture>
+            <source type="image/jpeg" sizes="(max-width:570px) 100vw, 960px" srcset="content/img/blur-320x.jpg 320w, content/img/blur-960x.jpg 960w, content/img/blur-1440x.jpg 1440w, content/img/blur-1920x.jpg 1920w">
+            <img src="content/img/blur-320x.jpg" class="d-block w-100 rounded-5" alt="Blurry image of top trees">
+        </picture>
+    </div>
+    <div class="carousel-item" style="width: 500px;">
+        <picture>
+        <source type="image/jpeg" sizes="(max-width:570px) 100vw, 960px" srcset="content/img/bnw-hongo-320x.JPG 320w, content/img/bnw-hongo-960x.JPG 960w, content/img/bnw-hongo-1440x.JPG 1440w, content/img/bnw-hongo-1920x.JPG 1920w">
+        <img src="content/img/bnw-hongo-320x.JPG" class="d-block w-100 rounded-5" alt="Black and white image of close up mushrooms">
+      </picture>
+    </div>
+            <div class="carousel-item" style="width: 500px;">
+        <picture>
+            <source type="image/jpeg" sizes="(max-width:570px) 100vw, 960px" srcset="content/img/wood-320x.JPEG 320w, content/img/wood-960x.JPEG 960w, content/img/wood-1440x.JPEG 1440w, content/img/wood-1920x.JPEG 1920w">
+            <img src="content/img/wood-320x.JPEG" class="d-block w-100 rounded-5" alt="Close up shot of a white flower">
+      </picture>
+    </div>
+    <div class="carousel-item" style="height: 300px;">
+        <picture>
+        <source type="image/jpeg" sizes="(max-width:570px) 100vw, 960px" srcset="content/img/bnw-trashcan-x320.JPEG 320w, content/img/bnw-trashcan-x960.JPEG 960w, content/img/bnw-trashcan-x1440.JPEG 1440w, content/img/bnw-trashcan-x1920.JPEG 1920w">
+        <img src="content/img/bnw-trashcan-x320.JPEG" class="d-block w-100 rounded-5" alt="Black and white image of an ally">
+      </picture>
+    </div>
+    <div class="carousel-item" style="width: 500px;">
+        <picture>
+            <source type="image/jpeg" sizes="(max-width:570px) 100vw, 960px" srcset="content/img/flor-320x.jpg 320w, content/img/flor-960x.jpg 960w, content/img/flor-1440x.jpg 1440w, content/img/flor-1920x.jpg 1920w">
+            <img src="content/img/flor-320x.jpg" class="d-block w-100 rounded-5" alt="Close up shot of a white flower">
+      </picture>
+    </div>
+        <div class="carousel-item" style="height: 300px;">
+        <picture>
+            <source type="image/jpeg" sizes="(max-width:570px) 100vw, 960px" srcset="content/img/rugby-boi-x320.jpg 320w, content/img/rugby-boi-x960.jpg 960w, content/img/rugby-boi-x1440.jpg 1440w, content/img/rugby-boi-x1920.jpg 1920w">
+            <img src="content/img/rugby-boi-x320.jpg" class="d-block w-100 rounded-5" alt="Portrait of a very good looking rugby lad">
+      </picture>
+    </div>
+        <div class="carousel-item" style="height: 300px;">
+        <picture>
+            <source type="image/jpeg" sizes="(max-width:570px) 100vw, 960px" srcset="content/img/dt-buildings-x320.JPEG 320w, content/img/dt-buildings-x960.JPEG 960w, content/img/dt-buildings-x1440.JPEG 1440w, content/img/dt-buildings-x1920.JPEG 1920w">
+            <img src="content/img/dt-buildings-x320.JPEG" class="d-block w-100 rounded-5" alt="Ottawa Downtown buildings">
+      </picture>
+    </div>
+        <div class="carousel-item" style="width: 500px;">
+        <picture>
+            <source type="image/jpeg" sizes="(max-width:570px) 100vw, 960px" srcset="content/img/metcalfe-320x.JPEG 320w, content/img/metcalfe-960x.JPEG 960w, content/img/metcalfe-1440x.JPEG 1440w, content/img/metcalfe-1920x.JPEG 1920w">
+            <img src="content/img/metcalfe-320x.JPEG" class="d-block w-100 rounded-5" alt="Street corner of a hotel with canadian flags">
+      </picture>
+    </div>
+  </div>
+</div>
+</div>
+</main>
+<footer>
+    <div class="container">
+        &copy;Sancer Design
+    </div>
+</footer>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+</body>
+</html>
