@@ -1,0 +1,27 @@
+:root{
+    --gris: #3B3B44;
+    --gris-azulado: #2D3047;
+    --azul: #51549A;
+    --verde: #419D78;
+    --accent: #F15F57;
+    --blanco: #F1F8EF;
+    /*Lighter Colours*/
+    --hover-azulado: #1e2032;
+}
+html{
+    background-color: var(--blanco);
+}
+nav{
+    background-color: var(--gris-azulado);
+}
+button{
+    background-color: var(--azul);
+}
+footer{
+    background-color: var(--gris-azulado);
+}
+.imagen{
+    width: 500px;
+    height: 500px;
+    object-fit:contain;
+}

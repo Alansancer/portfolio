@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link href="./styles/style.css" rel="stylesheet">
+    <title>Portfolio SanCer Design</title>
+</head>
+<body>
+    <nav class="navbar sm:navbar-expand bg-1 fg-2">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="./index.html">Sancer Design</a>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog class="drawer drawer-end " id="navbarNav" aria-labelledby="navbarNavLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body">
+        <ul class="navbar-nav d-flex flex-wrap ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+          </li>
+          <button class="btn-solid theme-secondary" type="button" data-bs-toggle="menu" aria-expanded="false">Portfolio</button>
+            <div class="menu menu-translucent">
+                <a class="menu-item" href="./photography.html">Photography</a>
+                <a class="menu-item" href="./motion.html">Motion Graphics</a>
+                <a class="menu-item" href="./video.html">Video Editing</a>
+                <hr class="menu-divider">
+                <a class="menu-item" href="./illustrations.html">Illustrations</a>
+                <a class="menu-item" href="./art.html">Traditional Art</a>
+            </div>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="./about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="./contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </dialog>
+  </div>
+</nav>
+    <header>
+      <div>
+        <div>
+          <h1>About Sancer Designer!</h1>
+          <p>Hello! I created Sancer Designer, as a mockup for my college assignments. Whenever I have to create a company, 
+            develop a website, or create designs I do them for this imaginary brand.<br>
+            The guy behind the website is Alan Santiago. I graduated with a BA (Hons.) in Communications and Media studies
+            and have always hold an interest for graphic design. After some thinking of where I wanted my life to go, I enrolled
+            back in school for Interactive Media Design! This first year has been amazing! I have been able to continue to push 
+            abilities and skills, while learning to use Adobe Suites such as; Adobe Photoshop, Adobe Illustrator, Lightroom Classic,
+            Premier Pro, After Effects and InDesin. Learning to use this abilities has also made me more aware of how to use other tools,
+            like Canva, and a bit of Blender.<br>
+            Now-a-days with AI I am trying to learn how to involve it in my work flow, and be able to use it as a tool rather than, as a 
+            solution to a design issue. I conside that with my background in Communications I have a deeper understanding of media and the
+            tools that are constantly being develop for the industry.</p>
+        </div>
+        <div>
+          <picture>
+            <source type="image/JPG" media="(min-width:300px)" srcset="content/img/yo-x320.JPG 320w, content/img/yo-x960.JPG 960w, content/img/yo-x1440.JPG 1440w">
+            <img src="./content/img/yo.JPG" class="rounded mx-auto d-block" alt="Portrait of a graphic designer and communicator">
+          </picture>
+        </div>
+      </div>
+    </header>
+    <main>
+
+    </main>
+
+    <footer>&copy;Sancer Design</footer>
+    
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+</body>
+</html>
