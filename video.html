@@ -9,104 +9,123 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
     <link href="https://unpkg.com/nes.css@2.3.0/css/nes.min.css" rel="stylesheet" />
-    <title>Portfolio SanCer Design</title>
+    <link href="./styles/style.css" rel="stylesheet">
+    <title>Video Editing | Portfolio | Sancer Design</title>
 </head>
-<body>
-    <nav class="navbar sm:navbar-expand bg-1 fg-2">
-      <div class="container-fluid">
-        <a class="navbar-brand" href="./index.html">Sancer Design</a>
-        <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon" aria-hidden="true"></span>
-        </button>
-        <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
-          <div class="drawer-header">
-            <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
-            <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
-          </div>
-          <div class="drawer-body">
-            <ul class="navbar-nav d-flex flex-wrap ms-auto">
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
-              </li>
-              <button class="btn-solid theme-secondary" type="button" data-bs-toggle="menu" aria-expanded="false">Portfolio</button>
-              <div class="menu menu-translucent">
-                <a class="menu-item" href="./photography.html">Photography</a>
-                <a class="menu-item" href="./motion.html" disabled>Motion Graphics</a>
-                <a class="menu-item" href="./video.html" disabled>Video Editing</a>
-                <hr class="menu-divider">
-                <a class="menu-item" href="./illustrations.html" disabled>Illustrations</a>
-                <a class="menu-item" href="./art.html" disabled>Traditional Art</a>
-              </div>
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="./about.html">About</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="./contact.html">Contact</a>
-              </li>
-            </ul>
-          </div>
-        </dialog>
-      </div>
+<body class="motion-page d-flex flex-column min-vh-100">
+    <a class="visually-hidden-focusable" href="#main-content">Skip to main content</a>
+
+    <!-- Primary Navigation -->
+    <nav class="navbar sm:navbar-expand bg-1 fg-2" aria-label="Main navigation">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="./index.html">Sancer Design</a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation menu">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+
+            <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+                <div class="drawer-header">
+                    <span class="drawer-title h5 mb-0" id="navbarNavLabel">Menu</span>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close navigation menu"></button>
+                </div>
+                <div class="drawer-body">
+                    <ul class="navbar-nav d-flex flex-wrap align-items-sm-center gap-2 ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="./index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <button class="btn-solid theme-secondary" type="button" data-bs-toggle="menu" aria-haspopup="true" aria-expanded="false" aria-controls="portfolioMenu">
+                                Portfolio
+                            </button>
+                            <div class="menu menu-translucent" id="portfolioMenu">
+                                <a class="menu-item" href="./photography.html">Photography</a>
+                                <a class="menu-item" href="./motion.html">Motion Graphics</a>
+                                <a class="menu-item active" aria-current="page" href="./video.html">Video Editing</a>
+                                <hr class="menu-divider">
+                                <a class="menu-item disabled" href="./illustrations.html" aria-disabled="true" tabindex="-1">Illustrations <span class="visually-hidden">(coming soon)</span></a>
+                                <a class="menu-item disabled" href="./art.html" aria-disabled="true" tabindex="-1">Traditional Art <span class="visually-hidden">(coming soon)</span></a>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </dialog>
+        </div>
     </nav>
 
-    <header>
-      <div class="md:container">
-        <div class="nes-container with-title is-centered">
-          <p class="title">Video Editing</p>
-          <p>Video editing is still very new for me, but I have had a great time figuring it out.<br>
-          Cannot wait to film more!</p>
+    <!-- Page Intro Header -->
+    <header class="py-4 py-md-5">
+        <div class="container">
+            <div class="nes-container with-title is-centered p-4 p-md-5 mt-2">
+                <h1 class="title h4 mb-0">Video Editing</h1>
+                <p class="mb-0 mt-2">
+                    Video editing is still very new for me, but I have had a great time figuring it out.
+                    Cannot wait to film more!
+                </p>
+            </div>
         </div>
-      </div>
     </header>
 
-    <main>
-      <div class="container">
-        <div id="carouselStackedIndicators" class="carousel slide">
-          <div class="carousel-inner rounded-5">
-            <div class="carousel-item active">
-              <div style="padding:56.25% 0 0 0;position:relative;">
-                <iframe src="https://player.vimeo.com/video/1253474121?autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="Editing Foundations"></iframe>
-              </div>
-            </div>
+    <!-- Main Video Showcase -->
+    <main id="main-content" class="flex-grow-1 py-3 pb-5">
+        <div class="container">
+            <section id="carouselStackedIndicators" class="carousel slide" aria-roledescription="carousel" aria-label="Video editing showcase">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="h5 mb-0">Edited Videos</h2>
+                    <span class="visually-hidden">Use previous, next, or slide buttons below to switch videos</span>
+                </div>
 
-            <div class="carousel-item">
-              <div style="padding:56.25% 0 0 0;position:relative;">
-                <iframe src="https://player.vimeo.com/video/1253474131?autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="interview-compress"></iframe>
-              </div>
-            </div>
+                <div class="carousel-inner rounded-5 overflow-hidden" aria-live="polite">
+                    <div class="carousel-item active" role="group" aria-roledescription="slide" aria-label="1 of 3: Editing Foundations">
+                        <div class="motion-video-box">
+                            <iframe src="https://player.vimeo.com/video/1253474121?autopause=0&player_id=0&app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" title="Editing Foundations"></iframe>
+                        </div>
+                    </div>
 
-            <div class="carousel-item">
-              <div style="padding:56.25% 0 0 0;position:relative;background:#419D78;">
-                <iframe src="https://player.vimeo.com/video/1253428005?autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="Learning how to edit"></iframe>
-              </div>
-            </div>
-          </div>
+                    <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="2 of 3: Interview Edit">
+                        <div class="motion-video-box">
+                            <iframe src="https://player.vimeo.com/video/1253474131?autopause=0&player_id=0&app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" title="interview-compress"></iframe>
+                        </div>
+                    </div>
 
-          <div class="d-flex justify-content-between align-items-center mt-2">
-            <div>
-              <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide="prev">
-                <span class="carousel-icon-prev" aria-hidden="true"></span>
-                <span class="visually-hidden">Previous</span>
-              </button>
-              <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide="next">
-                <span class="carousel-icon-next" aria-hidden="true"></span>
-                <span class="visually-hidden">Next</span>
-              </button>
-            </div>
-            <div class="carousel-indicators">
-              <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-              <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
-              <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
-            </div>
-          </div>
+                    <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="3 of 3: Learning How to Edit">
+                        <div class="motion-video-box" style="background-color: #419D78;">
+                            <iframe src="https://player.vimeo.com/video/1253428005?autopause=0&player_id=0&app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" title="Learning how to edit"></iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mt-3">
+                    <div class="d-flex gap-2" role="group" aria-label="Video slide controls">
+                        <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide="prev">
+                            <span class="carousel-icon-prev" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous video</span>
+                        </button>
+                        <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide="next">
+                            <span class="carousel-icon-next" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next video</span>
+                        </button>
+                    </div>
+                    <div class="d-flex gap-2" role="group" aria-label="Choose a video">
+                        <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="0" class="motion-indicator active" aria-current="true" aria-label="Show video 1: Editing Foundations"></button>
+                        <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="1" class="motion-indicator" aria-label="Show video 2: Interview Compress"></button>
+                        <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="2" class="motion-indicator" aria-label="Show video 3: Learning How to Edit"></button>
+                    </div>
+                </div>
+            </section>
         </div>
-      </div>
     </main>
 
-    <footer>
-      <div class="container">
-        &copy;Sancer Design
-      </div>
+    <!-- Sticky Bottom Footer -->
+    <footer class="py-3 mt-auto">
+        <div class="container text-center text-sm-start">
+            <small>© Sancer Design</small>
+        </div>
     </footer>
 
     <script src="https://player.vimeo.com/api/player.js"></script>

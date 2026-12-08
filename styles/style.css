@@ -1,52 +1,247 @@
-/* Typography */
+/* =====================================
+                general style
+======================================== */
+
+:root {
+    --gris: #3B3B44;
+    --gris-azulado: #2D3047;
+    --azul: #51549A;
+    --azul-dark: #3C3F78;
+    --azul-light: #6E71B8;
+    --verde: #419D78;
+    --accent: #F15F57;
+    --accent-dark: #CE443C;
+    --accent-light: #F6827B;
+    --blanco: #FFFFFF;
+}
+
 body {
     font-family: 'Open Sans', sans-serif;
+    color: var(--gris-azulado);
+    background-color: var(--blanco);
+}
+
+p,
+.fg-emphasis-secondary {
+    color: var(--gris-azulado);
 }
 
 h1, h2, h3, .navbar-brand {
     font-family: 'Fredoka', sans-serif;
 }
 
-/* Responsive carousel height: fits viewport cleanly without giant empty gaps */
-.hero-slide {
-    min-height: clamp(500px, 72vh, 760px);
-}
-
-/* Consistent image sizing across slides */
 .hero-img {
     max-width: min(100%, 420px);
     height: auto;
+    object-fit: contain;
+}
+.btn-accent,
+.btn-solid.theme-accent,
+button[type="submit"].btn-solid {
+    background-color: var(--accent) !important;
+    border-color: var(--accent) !important;
+    color: var(--blanco) !important;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+.btn-accent:hover,
+.btn-solid.theme-accent:hover,
+button[type="submit"].btn-solid:hover {
+    background-color: var(--accent-dark) !important;
+    border-color: var(--accent-dark) !important;
+    color: var(--blanco) !important;
+}
+.btn-accent:active,
+.btn-accent.active,
+.btn-solid.theme-accent:active,
+.btn-solid.theme-accent.active,
+button[type="submit"].btn-solid:active {
+    background-color: var(--accent-light) !important;
+    border-color: var(--accent-light) !important;
+    color: var(--gris-azulado) !important;
 }
 
-/* Visually disable upcoming portfolio links */
+/* =====================================
+                  nav style
+======================================== */
+
+.navbar {
+    background-color: var(--gris) !important;
+    color: var(--azul) !important;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .menu-item {
+    color: var(--azul) !important;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.navbar .navbar-brand:hover,
+.navbar .navbar-brand:focus-visible,
+.navbar .nav-link:hover,
+.navbar .nav-link:focus-visible,
+.navbar .menu-item:hover,
+.navbar .menu-item:focus-visible {
+    color: var(--azul-dark) !important;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link[aria-current="page"],
+.navbar .menu-item.active,
+.navbar .menu-item[aria-current="page"] {
+    color: var(--azul-light) !important;
+    font-weight: 600;
+}
+.page-nav-green .navbar,
+nav.navbar.page-nav-green {
+    background-color: var(--verde) !important;
+}
 .menu-item[aria-disabled="true"] {
     pointer-events: none;
     opacity: 0.5;
 }
-/* Desktop & Tablet: uniform height across all 3 slides */
+
+/* =====================================
+                 page style
+======================================== */
 .hero-slide {
+    min-height: clamp(500px, 72vh, 760px);
     height: clamp(560px, 75vh, 720px);
+    overflow: hidden;
 }
-/* Photography carousel: uniform height, variable width by orientation */
 .photo-slide {
     height: 400px;
 }
-
 .photo-horizontal {
     width: 560px;
-    max-width: 85vw; /* Prevents horizontal overflow on narrow screens */
+    max-width: 85vw;
 }
-
 .photo-vertical {
     width: 280px;
     max-width: 75vw;
 }
-
 .photo-img {
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
+
+.index-carousel .hero-slide {
+    background-color: var(--verde) !important;
+    color: var(--blanco);
+}
+
+.index-carousel .hero-slide h1,
+.index-carousel .hero-slide h2,
+.index-carousel .hero-slide p {
+    color: var(--blanco) !important;
+}
+
+.carousel-nav-btn {
+    background-color: var(--verde) !important;
+    border-color: var(--verde) !important;
+    color: var(--blanco) !important;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.carousel-nav-btn:hover,
+.carousel-nav-btn:focus-visible {
+    background-color: #327D5F !important;
+    border-color: #327D5F !important;
+}
+
+.carousel-nav-btn:active {
+    background-color: #59B891 !important;
+    border-color: #59B891 !important;
+}
+
+.motion-page .nes-container.with-title > .title {
+    margin-bottom: 0.75rem;
+}
+
+.motion-video-box {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: #111;
+}
+
+.motion-video-box iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+.motion-video-vertical {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--verde);
+}
+.motion-video-vertical iframe {
+    position: static;
+    width: auto;
+    max-width: 100%;
+    height: 100%;
+    aspect-ratio: 9 / 16;
+}
+
+.motion-indicator {
+    width: 14px;
+    height: 14px;
+    padding: 0;
+    border: 2px solid currentColor;
+    border-radius: 50%;
+    background: transparent;
+    opacity: 0.45;
+    cursor: pointer;
+}
+
+.motion-indicator.active,
+.motion-indicator[aria-current="true"] {
+    opacity: 1;
+    background: currentColor;
+}
+/* --- Contact (White Form + Green Outlines) --- */
+.contact-page .contact-form-card {
+    background-color: var(--blanco) !important;
+    border: 2px solid var(--verde) !important;
+    color: var(--gris-azulado) !important;
+}
+
+.contact-page .contact-form-card .form-label {
+    color: var(--gris-azulado) !important;
+    font-weight: 600;
+}
+
+.contact-page .contact-form-card .form-control {
+    background-color: var(--blanco) !important;
+    border: 2px solid var(--verde) !important;
+    color: var(--gris-azulado) !important;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-page .contact-form-card .form-control:focus,
+.contact-page .contact-form-card .form-control:focus-visible {
+    background-color: var(--blanco) !important;
+    border-color: var(--verde) !important;
+    box-shadow: 0 0 0 0.2rem rgba(65, 157, 120, 0.25) !important;
+    outline: none;
+}
+/* =====================================
+                   footer
+======================================== */
+
+footer {
+    width: 100%;
+    background-color: var(--gris) !important;
+    color: var(--blanco) !important;
+}
+
+/* =====================================
+                media queries
+======================================== */
 @media (min-width: 768px) {
     .contact-page .navbar .navbar-nav {
         display: flex !important;
@@ -60,6 +255,7 @@ h1, h2, h3, .navbar-brand {
     .contact-page .navbar .nav-item {
         margin-bottom: 0;
     }
+
     .contact-page header .row {
         display: flex !important;
         flex-wrap: nowrap !important;
@@ -73,8 +269,6 @@ h1, h2, h3, .navbar-brand {
     }
 }
 
-/* Mobile (< 768px): tall enough for Slide 2's paragraph + button + image,
-   forcing Slide 1 and Slide 3 to match that exact height */
 @media (max-width: 760px) {
     .hero-slide {
         height: 760px;
@@ -83,6 +277,7 @@ h1, h2, h3, .navbar-brand {
     .hero-img {
         max-height: 340px;
     }
+
     .photo-slide {
         height: 280px;
     }
