@@ -8,134 +8,142 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
-    <title>Portfolio SanCer Design</title>
+    <link rel="stylesheet" href="./styles/style.css">
+    <title>Portfolio | Sancer Design</title>
 </head>
-<body>
-    <nav class="navbar sm:navbar-expand bg-1 fg-2">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#casa">Sancer Design</a>
-    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon" aria-hidden="true"></span>
-    </button>
-    <dialog class="drawer drawer-end " id="navbarNav" aria-labelledby="navbarNavLabel">
-      <div class="drawer-header">
-        <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
-      </div>
-      <div class="drawer-body">
-        <ul class="navbar-nav d-flex flex-wrap ms-auto">
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#casa">Home</a>
-          </li>
-          <button class="btn-solid theme-secondary" type="button" data-bs-toggle="menu" aria-expanded="false">Portfolio</button>
-            <div class="menu menu-translucent">
-                <a class="menu-item" href="./photography.html">Photography</a>
-                <a class="menu-item" href="./motion.html" disabled>Motion Graphics</a>
-                <a class="menu-item" href="./video.html" disabled>Video Editing</a>
-                <hr class="menu-divider">
-                <a class="menu-item" href="./illustrations.html" disabled>Illustrations</a>
-                <a class="menu-item" href="./art.html" disabled>Traditional Art</a>
-            </div>
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="./about.html">About</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="./contact.html">Contact</a>
-          </li>
-        </ul>
-      </div>
-    </dialog>
-  </div>
-</nav>
-    <header id="casa">
-    <div id="carouselExampleContent" class="carousel slide">
-        <div class="d-flex justify-content-between align-items-center mb-3">
-            <h5 class="mb-0">Welcome to Sancer Design</h5>
+<body class="d-flex flex-column min-vh-100">
+    <a class="visually-hidden-focusable" href="#casa">Skip to main content</a>
+    <nav class="navbar sm:navbar-expand bg-1 fg-2" aria-label="Main navigation">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#casa">Sancer Design</a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation menu">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
 
-            <div>
-                <button class="btn-icon btn-sm" type="button"
-                    data-bs-target="#carouselExampleContent"
-                    data-bs-slide="prev">
-                    <span class="carousel-icon-prev" aria-hidden="true"></span>
-                    <span class="visually-hidden">Previous</span>
-                </button>
-                <button class="btn-icon btn-sm" type="button"
-                    data-bs-target="#carouselExampleContent"
-                    data-bs-slide="next">
-                    <span class="carousel-icon-next" aria-hidden="true"></span>
-                    <span class="visually-hidden">Next</span>
-                </button>
-            </div>
+            <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+                <div class="drawer-header">
+                    <span class="drawer-title h5 mb-0" id="navbarNavLabel">Menu</span>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close navigation menu"></button>
+                </div>
+                <div class="drawer-body">
+                    <ul class="navbar-nav d-flex flex-wrap align-items-sm-center gap-2 ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#casa">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <button class="btn-solid theme-secondary" type="button" data-bs-toggle="menu" aria-haspopup="true" aria-expanded="false" aria-controls="portfolioMenu">
+                                Portfolio
+                            </button>
+                            <div class="menu menu-translucent" id="portfolioMenu">
+                                <a class="menu-item" href="./photography.html">Photography</a>
+                                <a class="menu-item" href="./motion.html">Motion Graphics</a>
+                                <a class="menu-item" href="./video.html">Video Editing</a>
+                                <hr class="menu-divider">
+                                <a class="menu-item disabled" href="./illustrations.html" aria-disabled="true" tabindex="-1">Illustrations <span class="visually-hidden">(coming soon)</span></a>
+                                <a class="menu-item disabled" href="./art.html" aria-disabled="true" tabindex="-1">Traditional Art <span class="visually-hidden">(coming soon)</span></a>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </dialog>
         </div>
+    </nav>
 
-        <div class="carousel-inner rounded-5">
-            <div class="carousel-item active">
-                <div class="d-flex flex-column justify-content-center bg-subtle-primary p-9 bg-1"
-                    style="min-height: 850px;">
-                    <div class="row">
-                        <div class="col-6">
-                    <h1>Welcome Future Employer! :D</h1>
-                    <p class="fg-emphasis-secondary mb-3">
-                        Current Interactive Media Designer student with a
-                        Bachelor in Communication and Media Studies
-                    </p>
-                    </div>
-                    <div class="col-6">
-                    <picture>
-                        <source type="image/jpg" media="(min-width:300px)" srcset="content/Quetzalcoatl-oro-320x320.jpg 320w, content/Quetzalcoatl-oro-960x960.jpg 960w, content/Quetzalcoatl-oro-1440x1440.jpg 1440w, content/Quetzalcoatl-oro-1600x1600.jpg 1600w">
-                        <img src="./content/Quetzalcoatl-oro.jpg" class="img-thumbnail imagen" alt="Gold outline of Quetzalcoatl (Aztec god)">
-                    </picture>
-                    </div>
+    <main id="casa" class="flex-grow-1 d-flex flex-column justify-content-center py-3">
+        <div class="container">
+            <section id="carouselExampleContent" class="carousel slide" aria-roledescription="carousel" aria-label="Portfolio highlights">
+                
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="h5 mb-0">Welcome to Sancer Design</h2>
+                    <div class="d-flex gap-2" role="group" aria-label="Slide controls">
+                        <button class="btn-icon btn-sm" type="button"
+                            data-bs-target="#carouselExampleContent"
+                            data-bs-slide="prev">
+                            <span class="carousel-icon-prev" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous slide</span>
+                        </button>
+                        <button class="btn-icon btn-sm" type="button"
+                            data-bs-target="#carouselExampleContent"
+                            data-bs-slide="next">
+                            <span class="carousel-icon-next" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next slide</span>
+                        </button>
                     </div>
                 </div>
-            </div>
 
-            <div class="carousel-item">
-                <div class="d-flex flex-column justify-content-center text-center bg-subtle-success p-9 bg-2"
-                    style="min-height: 850px;">
-                    <div class="row">
-                    <div class="col-6">
-                    <h2>A bit about me</h2>
-                    <p class="fg-emphasis-secondary mb-3">
-                        I’m a communications manager, photographer, and graphic designer with a background in media studies and film.
-                        I’m passionate about visual storytelling, strategic
-                        communication, and creative collaboration. With experience
-                        in leadership, content creation, and brand management,
-                        I’m eager to continue growing in communications, public
-                        relations, and media management while refining my
-                        photography and design skills.
-                    </p>
-                    <div>
-                        <a class="btn-solid theme-inverse" href="./about.html">Get to Know me</a>
+                <div class="carousel-inner rounded-5" aria-live="polite">
+                    <div class="carousel-item active" role="group" aria-roledescription="slide" aria-label="1 of 3: Welcome">
+                        <div class="hero-slide d-flex flex-column justify-content-center bg-subtle-primary bg-1 px-4 py-5 md:p-6">
+                            <div class="row align-items-center gy-4 gx-md-5">
+                                <div class="col-12 md:col-6 text-center md:text-start">
+                                    <h1>Welcome Future Employer! :D</h1>
+                                    <p class="fg-emphasis-secondary mb-0">
+                                        Current Interactive Media Designer student with a
+                                        Bachelor in Communication and Media Studies
+                                    </p>
+                                </div>
+                                <div class="col-12 md:col-6 text-center">
+                                    <picture>
+                                        <source type="image/jpg" media="(min-width:300px)" srcset="content/Quetzalcoatl-oro-320x320.jpg 320w, content/Quetzalcoatl-oro-960x960.jpg 960w, content/Quetzalcoatl-oro-1440x1440.jpg 1440w, content/Quetzalcoatl-oro-1600x1600.jpg 1600w">
+                                        <img src="./content/Quetzalcoatl-oro.jpg" class="img-thumbnail imagen hero-img" alt="Gold outline illustration of Quetzalcoatl, the Aztec feathered serpent deity">
+                                    </picture>
+                                </div>
+                            </div>
+                        </div>
                     </div>
+                    <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="2 of 3: About me">
+                        <div class="hero-slide d-flex flex-column justify-content-center bg-subtle-success bg-2 px-4 py-5 md:p-6">
+                            <div class="row align-items-center gy-4 gx-md-5">
+                                <div class="col-12 md:col-6 text-center md:text-start">
+                                    <h2>A bit about me</h2>
+                                    <p class="fg-emphasis-secondary mb-4">
+                                        I’m a communications manager, photographer, and graphic designer with a background in media studies and film.
+                                        I’m passionate about visual storytelling, strategic communication, and creative collaboration. With experience
+                                        in leadership, content creation, and brand management, I’m eager to continue growing in communications, public
+                                        relations, and media management while refining my photography and design skills.
+                                    </p>
+                                    <a class="btn-solid theme-inverse" href="./about.html">Get to Know me</a>
+                                </div>
+                                <div class="col-12 md:col-6 text-center">
+                                    <picture>
+                                        <source type="image/jpeg" media="(min-width: 300px)" srcset="content/img/yo-x320.JPG 320w, content/img/yo-x960.JPG 960w, content/img/yo-x1440.JPG 1440w" sizes="(max-width: 768px) 100vw, 50vw">
+                                        <img src="./content/img/yo.JPG" class="img-fluid rounded mx-auto d-block imagen hero-img" alt="Portrait of Sancer, graphic designer and communicator">
+                                    </picture>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    <div class="col-6">
-                        <picture>
-                            <source type="image/JPG" media="(min-width:300px)" srcset="content/img/yo-x320.JPG 320w, content/img/yo-x960.JPG 960w, content/img/yo-x1440.JPG 1440w">
-                            <img src="./content/img/yo.JPG" class="rounded mx-auto d-block imagen" alt="Portrait of a graphic designer and communicator">
-                        </picture>
+                    <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="3 of 3: Contact">
+                        <div class="hero-slide d-flex flex-column justify-content-center text-center md:text-end bg-subtle-warning bg-3 px-4 py-5 md:p-6">
+                            <div class="row justify-content-end">
+                                <div class="col-12 md:col-8">
+                                    <h2>Get In Touch</h2>
+                                    <p class="fg-emphasis-secondary mb-4">
+                                        I would be happy to work with you and bring your ideas to life.
+                                    </p>
+                                    <a class="btn-solid theme-inverse" href="./contact.html">Contact me</a>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    </div>
+
                 </div>
-            </div>
-            <div class="carousel-item">
-                <div class="d-flex flex-column justify-content-center text-end bg-subtle-warning p-9 bg-3"
-                    style="min-height: 850px;">
-                    <h2>Get In Touch</h2>
-                    <p class="fg-emphasis-secondary mb-3">
-                        I would be happy to work with you and bring your ideas to life.
-                    </p>
-                    <div>
-                        <a class="btn-solid theme-inverse" href="./contact.html">
-                            Contact me
-                        </a>
-                    </div>
-                </div>
-            </div>
+            </section>
         </div>
-    </div>
-</header>
-    <footer>&copy;Sancer Design</footer>
+    </main>
+
+    <footer class="py-3 mt-auto">
+        <div class="container text-center text-sm-start">
+            <small>© Sancer Design</small>
+        </div>
+    </footer>
+
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
 </body>
 </html>

@@ -1,0 +1,97 @@
+/* Typography */
+body {
+    font-family: 'Open Sans', sans-serif;
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: 'Fredoka', sans-serif;
+}
+
+/* Responsive carousel height: fits viewport cleanly without giant empty gaps */
+.hero-slide {
+    min-height: clamp(500px, 72vh, 760px);
+}
+
+/* Consistent image sizing across slides */
+.hero-img {
+    max-width: min(100%, 420px);
+    height: auto;
+}
+
+/* Visually disable upcoming portfolio links */
+.menu-item[aria-disabled="true"] {
+    pointer-events: none;
+    opacity: 0.5;
+}
+/* Desktop & Tablet: uniform height across all 3 slides */
+.hero-slide {
+    height: clamp(560px, 75vh, 720px);
+}
+/* Photography carousel: uniform height, variable width by orientation */
+.photo-slide {
+    height: 400px;
+}
+
+.photo-horizontal {
+    width: 560px;
+    max-width: 85vw; /* Prevents horizontal overflow on narrow screens */
+}
+
+.photo-vertical {
+    width: 280px;
+    max-width: 75vw;
+}
+
+.photo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+@media (min-width: 768px) {
+    .contact-page .navbar .navbar-nav {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: flex-end !important;
+        margin-left: auto !important;
+        gap: 0.5rem;
+    }
+
+    .contact-page .navbar .nav-item {
+        margin-bottom: 0;
+    }
+    .contact-page header .row {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+    }
+
+    .contact-page header .row > div {
+        flex: 0 0 50% !important;
+        max-width: 50% !important;
+        width: 50% !important;
+    }
+}
+
+/* Mobile (< 768px): tall enough for Slide 2's paragraph + button + image,
+   forcing Slide 1 and Slide 3 to match that exact height */
+@media (max-width: 760px) {
+    .hero-slide {
+        height: 760px;
+    }
+
+    .hero-img {
+        max-height: 340px;
+    }
+    .photo-slide {
+        height: 280px;
+    }
+
+    .photo-horizontal {
+        width: 340px;
+    }
+
+    .photo-vertical {
+        width: 200px;
+    }
+}
